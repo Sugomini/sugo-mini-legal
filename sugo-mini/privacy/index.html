@@ -30,7 +30,7 @@
 <li><strong>Setup and preferences.</strong> Sugo-mini creates an app session identifier and a starting display name. It saves your agreement choice, age band, skill level, stance, board setup and preferences so the app can resume with your settings. You can enter a display name and add an avatar. Entry uses <strong>Get Started</strong> and does not ask for an email address, phone number or password.</li>
 <li><strong>Practice and equipment.</strong> The app saves the sessions, trick attempts and makes, goals, plans, diary entries, voice notes, scores, equipment records, named spots and sketches you create. It uses these records to show your history, results, recommendations and progress. Practice reviews, weekly targets, routine templates, routine times and private notes are saved when you use those features. A spot name is text you enter. The app does not request device location.</li>
 <li><strong>Media and drawings.</strong> The app uses photos, clips and voice recordings you choose to capture or import, along with trims, frame markers and annotations you add. Imported video is processed to remove location metadata before it is accepted into the app. Re-encoded photos are saved as JPEGs.</li>
-<li><strong>Crew activity.</strong> The app uses display names, invite codes, posts, captions, comments, reactions, style votes, challenge progress, groups and games as needed for the Crew features you choose. It also saves your hide and block choices and report tickets. For ages 16–17, friends-only visibility is enabled by default and a setting can disable comments on your Snapshots.</li>
+<li><strong>Crew activity on this device.</strong> Snapshots includes built-in example posts and skaters. Posts, captions, comments, reactions, saved invite codes, style votes, challenge progress, hides, blocks and report tickets you create or change in Crew stay in this app installation. Invite codes add entries to your local friends list. They do not transmit your Snapshots or comments to other devices. You can turn off comments on your Snapshots.</li>
 <li><strong>Purchases.</strong> Apple processes Grips purchases through StoreKit. The app uses the product and verified transaction identifier to credit the correct amount and avoid duplicate credit. It saves your balance, redemption history as reflected in unlocked items, and credited transaction identifiers with your app records. The app does not receive or store your payment card number.</li>
 </ul>
 <h2>2. Feature paths</h2>
@@ -71,8 +71,8 @@
 <td>The app saves routine names, drills, cues and planned durations. It keeps the active timer state so you can resume a run. Saved runs include start and end times, elapsed time by step, completion or skip status, and optional private notes. These runs are separate from skate session trick totals.</td>
 </tr>
 <tr>
-<td><strong>Tricks</strong> → trick details, roadmap, history, wishlist, combo, fear ladder, quiz, flashcards or custom trick</td>
-<td>Direction progress, selected errors, goals and dates, authored trick steps, practice plans and review responses as applicable.</td>
+<td><strong>Tricks</strong> → trick details, roadmap or combo builder</td>
+<td>Saved attempt and make counts inform trick and direction progress. The combo builder uses the tricks you select and their order.</td>
 </tr>
 </tbody></table></div>
 <h3>Media and personal records</h3>
@@ -88,11 +88,11 @@
 <td>Camera for the shot, optional microphone for original sound, or Photos access for a chosen import. The app keeps the clip, duration, trick and practice association.</td>
 </tr>
 <tr>
-<td><strong>Video Review</strong> → markers, comparison, drawing, montage or feedback</td>
-<td>The selected clips, playback position, frame marks, drawings, trim ranges, clip order and audio choice. A feedback note is associated with the selected frame and Crew participant.</td>
+<td><strong>Video Review</strong> → markers, comparison or frame drawing, or <strong>Montage Editor</strong></td>
+<td>The review tools use the clips, playback position, frame marks and drawings you select. A montage uses the chosen clips, order, trim ranges and audio setting.</td>
 </tr>
 <tr>
-<td>Practice card, diary summary, personal best, year summary or montage → image or video export</td>
+<td>Practice card, diary summary or montage → image or video export</td>
 <td>Photos add access may be requested to save an export. The iOS share sheet can send an export to a destination you select.</td>
 </tr>
 <tr>
@@ -111,10 +111,6 @@
 <td><strong>Me</strong> → style archive or <strong>Edit Profile</strong> → take or choose a photo</td>
 <td>Camera or Photos access when requested. The selected media and tags or display name are kept with the look or profile. Deck designs and outfit votes are saved when you create them.</td>
 </tr>
-<tr>
-<td><strong>Me</strong> → personal bests or fall and recovery records</td>
-<td>Values, units and dates you enter, or the body area and date you choose to record.</td>
-</tr>
 </tbody></table></div>
 <h3>Crew and controls</h3>
 <div class="table"><table>
@@ -125,8 +121,8 @@
 </tr>
 </thead>
 <tbody><tr>
-<td>Practice card or supported item → share to <strong>Snapshots</strong></td>
-<td>The shared item, display name, optional caption, clip if selected and visibility choice. Private notes are excluded from a shared practice card.</td>
+<td>Practice card → <strong>Share to Snapshots</strong></td>
+<td>The app saves the practice card, display name, caption and any linked session clip to the local feed. Private review notes are excluded.</td>
 </tr>
 <tr>
 <td><strong>Snapshots</strong> → <strong>Post Detail</strong> → reaction or <strong>Send</strong></td>
@@ -163,7 +159,7 @@
 </tbody></table></div>
 <h2>3. Storage, sharing and retention</h2>
 <p>Settings and user-created records are stored in the app&#39;s preferences. Saved clips, photos and recordings are kept in the app&#39;s media directory until you remove them or clear your data. The app does not sell personal information. Apple processes App Store payments under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. The legal and support site is hosted on GitHub Pages. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for GitHub&#39;s handling of website visits.</p>
-<p>Sharing to Crew, adding an export to Photos, choosing a destination in the iOS share sheet and sending a support email are separate actions. Email you send is handled by your email provider and the support mailbox. Support keeps correspondence as needed to answer requests, handle reports and meet legal obligations. Deleting app data does not remove email already sent, Apple purchase history or copies you saved to Photos or shared elsewhere.</p>
+<p>Posting to Snapshots creates a local entry. Adding an export to Photos, choosing a destination in the iOS share sheet and sending a support email are separate actions. Email you send is handled by your email provider and the support mailbox. Support keeps correspondence as needed to answer requests, handle reports and meet legal obligations. Deleting app data does not remove email already sent, Apple purchase history or copies you saved to Photos or shared elsewhere.</p>
 <p>Session reviews, the weekly practice goal and routine records are stored with your app preferences and practice data. Session review notes and routine notes are kept separately from the content shown in Crew Snapshots. You can remove your weekly goal or delete a saved routine run and its note. Deleting a routine template leaves its saved runs in Routine History until you delete them or choose <strong>Delete All Data</strong>. Discarding an active routine clears that run without adding it to history.</p>
 <h2>4. Facial data</h2>
 <h3>4.1 What the app receives</h3>
@@ -171,7 +167,7 @@
 <h3>4.2 How it is used</h3>
 <p>The app displays optional avatars, appearance and deck photos, and skate clips. Review tools use playback, timing and drawings selected by you. They do not analyze faces.</p>
 <h3>4.3 Storage and disclosure</h3>
-<p>Saved photos and clips are stored in the app&#39;s media directory. They may appear in a Crew item you choose to share. An image or clip leaves the app when you direct an export to Photos, choose a share destination or attach it to an email.</p>
+<p>Saved photos and clips are stored in the app&#39;s media directory. A clip linked to a Practice Card can appear in a local Snapshot. An image or clip leaves the app when you direct an export to Photos, choose a share destination or attach it to an email.</p>
 <h3>4.4 Retention and deletion</h3>
 <p>Saved photos and clips remain until you remove the item or use Delete All Data. Removing app media does not delete the original in Photos or copies you exported or shared.</p>
 <h3>4.5 Scope of this chapter</h3>
